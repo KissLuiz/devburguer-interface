@@ -17,13 +17,13 @@ export const ButtonGroup = styled.div`
         height: 32px;
         width: 32px;
         color: ${props => props.theme.white};
-        background-color: ${props => props.theme.purple};;
+        background-color: ${props => props.theme.blue};;
         border-radius: 8px;
         transition: all 0.4s;
         border: none;
 
         &:hover {
-            background-color: ${props => props.theme.secondDarkPurple};;
+            background-color: ${props => props.theme.secondDarkblue};;
         }
     }
 `

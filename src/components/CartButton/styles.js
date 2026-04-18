@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 export const ContainerButton = styled.button `
-    background-color: ${props => props.theme.purple};;
+    background-color: ${props => props.theme.blue};;
     width: 100%;
     height: 52px;
     border: 0;
@@ -10,7 +10,7 @@ export const ContainerButton = styled.button `
     color: ${props => props.theme.w};
 
     &:hover {
-        background-color: ${props => props.theme.secondDarkPurple};;
+        background-color: ${props => props.theme.secondDarkblue};;
     }
 `
 

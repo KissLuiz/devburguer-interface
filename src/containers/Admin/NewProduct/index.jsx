@@ -16,7 +16,7 @@ const schema = yup.object({
     file: yup.mixed().test('required', 'Escolha um arquivo', value => {
         return value && value.length > 0;
     }).test('fileSize', 'Carregue arquivos até 5MB', value => {
-        return value && value.length > 0 && value[0].size <= 50000;
+        return value && value.length > 0 && value[0].size <= 5 * 1024 * 1024;
     }).test('type', 'Somente arquivos PNG ou JPEG são aceitos.', value => {
         return value && value.length > 0 && (value[0].type === 'image/jpeg' || value[0].type === 'image/png')
     }),

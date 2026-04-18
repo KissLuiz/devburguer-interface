@@ -38,14 +38,14 @@ export const Navigation = styled.nav`
 `
 
 export const HeaderLink = styled(Link)`
-    color: ${props => props.$isActive ? props => props.theme.purple : props => props.theme.white};
+    color: ${props => props.$isActive ? props => props.theme.blue : props => props.theme.white};
     text-decoration: none;
     font-size: 16px;
     font-weight: 600;
     transition: color 0.3s ease-in-out;
 
     &:hover {
-        color: ${props => props.theme.purple};
+        color: ${props => props.theme.blue};
     }
 `
 
@@ -69,7 +69,7 @@ export const Profile = styled.div`
 
         span {
             font-weight: 600;
-            color: ${props => props.theme.purple};
+            color: ${props => props.theme.blue};
         }
     }
 `

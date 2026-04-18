@@ -63,7 +63,7 @@ export const Title = styled.h2 `
 
     span {
         font-family: 'Road Rage',sans-serif;
-        color: ${props => props.theme.purple};;
+        color: ${props => props.theme.blue};;
     }
 `
 

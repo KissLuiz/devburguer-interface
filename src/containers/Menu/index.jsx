@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { BackButton, Banner, CategoryButton, CategoryMenu, Container, ProductsContainer } from "./styles";
+import { Banner, CategoryButton, CategoryMenu, Container, ProductsContainer } from "./styles";
 import { api } from "../../services/api";
 import { formatPrice } from "../../utils/formatPrice";
 import { CardProduct } from "../../components/CardProduct";
@@ -67,11 +67,6 @@ export function Menu() {
                 <h1>O MELHOR <br /> HAMBURGUER <br /> ESTÁ AQUI! <span>Esse cardápio está irresistível!</span></h1> 
             </Banner>
             <CategoryMenu>
-            <BackButton onClick={() => {
-                navigate({
-                    pathname: '/'
-                })
-            }}>Voltar</BackButton>
                 {categories.map(category => (
                     <CategoryButton key={category.id} $isActiveCategory={category.id === activeCategory} onClick={() => {
                         navigate(

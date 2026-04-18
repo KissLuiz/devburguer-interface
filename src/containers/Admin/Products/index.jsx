@@ -30,7 +30,7 @@ export function Products() {
 
     function isOffer(offer){
         if(offer){
-            return <CheckCircleIcon color="green" size={20}/>
+            return <CheckCircleIcon color="orange" size={20}/>
         }else {
             return <XCircleIcon color="red" size={20}/>
         }

@@ -22,8 +22,8 @@ export const FilterOptions = styled.button `
     cursor: pointer;
     background: none;
     border: none;
-    color: ${props => props.$isActiveStatus ? props.theme.purple : props.theme.darkGray};
-    border-bottom: ${props => props.$isActiveStatus ? `3px solid ${props.theme.purple}` : `none`};
+    color: ${props => props.$isActiveStatus ? props.theme.blue : props.theme.darkGray};
+    border-bottom: ${props => props.$isActiveStatus ? `3px solid ${props.theme.blue}` : `none`};
     font-weight: ${props => props.$isActiveStatus ? 'bold' : 'normal'};
     font-size: 18px;
     line-height: 20px;

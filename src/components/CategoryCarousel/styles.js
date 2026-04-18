@@ -13,7 +13,7 @@ export const Title = styled.h2 `
 
     font-size: 32px;
     font-weight: 800;
-    color: ${props => props.theme.purple};;
+    color: ${props => props.theme.blue};;
     padding-bottom: 12px;
     position: relative;
     text-align: center;
@@ -26,7 +26,7 @@ export const Title = styled.h2 `
         bottom: 0;
         width: 56px;
         height: 6px;
-        background-color: ${props => props.theme.purple};;
+        background-color: ${props => props.theme.blue};;
         left: calc(50% - 28px);
         border-radius: 20px;
     }
@@ -58,7 +58,7 @@ export const CategoryButton = styled(Link) `
     text-decoration: none;
 
     &:hover {
-        background-color: ${props => props.theme.purple};;
+        background-color: ${props => props.theme.blue};;
     }
 `
 

@@ -59,7 +59,7 @@ export const Title = styled.h2 `
     font-size: 40px;
     line-height: 100%;
     text-align: center;
-    color: ${props => props.theme.purple};;
+    color: ${props => props.theme.blue};;
 
 
 `

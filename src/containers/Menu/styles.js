@@ -50,7 +50,7 @@ export const CategoryMenu = styled.div `
 
 export const CategoryButton = styled(Link) `
     text-decoration: none;
-    color: ${props => props.$isActiveCategory ? props => props.theme.purple : '#8d8d8d'};
+    color: ${props => props.$isActiveCategory ? props => props.theme.blue : '#8d8d8d'};
     cursor: pointer;
     background: none;
     font-size: 24px;
@@ -58,7 +58,7 @@ export const CategoryButton = styled(Link) `
     padding-bottom: 5px;
     line-height: 20px;
     border: none;
-    border-bottom: ${props => props.$isActiveCategory && `2px solid ${props => props.theme.purple}`};
+    border-bottom: ${props => props.$isActiveCategory && `2px solid ${props => props.theme.blue}`};
 
 `
 
@@ -75,7 +75,7 @@ export const ProductsContainer = styled.div `
 export const BackButton = styled(Link) `
     text-decoration: none;
     color: #fff;
-    background-color: ${props => props.theme.purple};;
+    background-color: ${props => props.theme.blue};;
     border-radius: 10px;
     height: 50px;
     width: 100px;
