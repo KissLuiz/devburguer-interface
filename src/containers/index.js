@@ -9,3 +9,6 @@ export * from './Admin/Orders';
 export * from './Admin/NewProduct';
 export * from './Admin/EditProduct';
 export * from './Admin/Products';
+export * from './Admin/NewCoupon';
+export * from './Admin/Coupon';
+export * from './Admin/EditCoupon';

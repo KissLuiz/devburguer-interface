@@ -20,6 +20,18 @@ export const navLinks = [
         label: 'Adicionar Produto',
         path: '/admin/novo-produto',
         icon: <ListPlusIcon />
-    }
+    },
+    {
+        id: 4,
+        label: 'Cupons',
+        path: '/admin/cupons',
+        icon: <ListPlusIcon />
+    },
+    {
+        id: 5,
+        label: 'Adicionar Cupom',
+        path: '/admin/novo-cupom',
+        icon: <ListPlusIcon />
+    },
 
 ]

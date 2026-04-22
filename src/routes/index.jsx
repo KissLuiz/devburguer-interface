@@ -1,6 +1,6 @@
 import { createBrowserRouter, Routes, Route} from "react-router-dom";
 
-import { Register, Login, Home, Menu, Cart, CompletePayment, Checkout, Orders, NewProduct, EditProduct, Products } from "../containers";
+import { Register, Login, Home, Menu, Cart, CompletePayment, Checkout, Orders, NewProduct, EditProduct, Products, NewCoupon, EditCoupon, Coupons} from "../containers";
 import { Header, Footer } from "../components";
 import { UserLayout } from "../layouts/UserLayout";
 import { AdminLayout } from "../layouts/AdminLayout";
@@ -21,6 +21,9 @@ export function Router() {
                 <Route path="/admin/novo-produto" element={<NewProduct />}/>
                 <Route path="/admin/editar-produto" element={<EditProduct />}/>
                 <Route path="/admin/produtos" element={<Products />}/>
+                <Route path="/admin/novo-cupom" element={<NewCoupon />}/>
+                <Route path="/admin/cupons" element={<Coupons />}/>
+                <Route path="/admin/editar-cupom" element={<EditCoupon />}/>
             </Route>
 
             <Route path="/login" element={<Login />}/>
